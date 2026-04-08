@@ -334,7 +334,7 @@ with tab3:
 # TAB 4: MAP
 # -----------------------------------
 with tab4:
-    st.subheader("Regional Pollution Radar (Animation)")
+    st.subheader("Regional Pollution Radar")
     
     # Use global df to show all locations over time
     map_df = df.copy()
