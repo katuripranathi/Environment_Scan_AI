@@ -368,7 +368,9 @@ with tab4:
             height=600,
             title="Pollution Hotspots Radar Over Time"
         )
-        fig_map.update_layout(mapbox_style="open-street-map")
+        fig_map.update_layout(
+    map=dict(style="open-street-map")
+)
         fig_map.update_layout(margin={"r": 0, "t": 40, "l": 0, "b": 0})
         st.plotly_chart(fig_map, use_container_width=True)
     else:
