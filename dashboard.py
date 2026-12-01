@@ -344,7 +344,7 @@ with tab4:
         map_df["time_str"] = map_df["timestamp"].dt.strftime("%Y-%m-%d %H:00")
         map_df = map_df.sort_values("timestamp")
         
-        fig_map = px.scatter_mapbox(
+        fig_map = px.scatter_map(
             map_df,
             lat="latitude",
             lon="longitude",
